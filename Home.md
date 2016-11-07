@@ -10,12 +10,25 @@ The main goal of the project is to control the lighting in summer and winter in 
 
 Component Parts
 
-Hardware: there's a frame with louvers, connected to 
+Hardware: there's a frame with louvers, connected to two stepper motors. They connect to an Arduino which is also connected to sensors. 
 
-A relay, to control power to the device. (OUTPUT)
-A current sensor, to measure the power usage of whatever is plugged in to the device. (INPUT)
-A wifi chip, to transmit power usage data to the cloud and receive on/off instructions from the cloud. (INPUT & OUTPUT)
-On the software side, there's a web page that shows you the power consumption over time of whatever is plugged in to your outlet, and allows you to remotely turn on or off the power to whatever is plugged in. This software will have a few main components:
+An Arduino UNO
+Sensors (?) Light Sensors + Heat Sensors
+2 Stepper Motors
+Laser cut wood panels for louvers and box
+Laser cur Gears
+Wires
+
+
+
+
+
+
+
+
+
+
+
 
 A database, to store reported current usage data. (DATA)
 A user login system, to uniquely identify people coming to the site and connect to the correct devices. (DATA)
@@ -23,9 +36,9 @@ A graphing system, to draw out historical power usage data. (OUTPUT)
 A few buttons to control the on/off state of the devices. (INPUT)
 Block Diagram
 
-Smart plug block diagram
 
-Challenges
+
+Challenges:
 
 I anticipate working with 120V to be challenging and require special consideration as the failure modes are potentially lethal. I plan to research best practices with working on high-voltage projects and will apply those practices to my work.
 
