@@ -13,47 +13,29 @@ Component Parts
 Hardware: there's a frame with louvers, connected to two stepper motors. They connect to an Arduino which is also connected to sensors. 
 
 An Arduino UNO
-Sensors (?) Light Sensors + Heat Sensors
+Sensors: Light Sensors + Heat Sensors
 2 Stepper Motors
-Laser cut wood panels for louvers and box
+Laser cut wood panels for louvers and box - 6 pieces
 Laser cur Gears
+geared rod - 2 pieces
 Wires
 
-
-
-
-
-
-
-
-
-
-
-
-A database, to store reported current usage data. (DATA)
-A user login system, to uniquely identify people coming to the site and connect to the correct devices. (DATA)
-A graphing system, to draw out historical power usage data. (OUTPUT)
-A few buttons to control the on/off state of the devices. (INPUT)
-Block Diagram
-
-
+Softeare:
+Collect the Data from the sensors
+Process the data 
+Send the data to Motors to tun the Louvers
 
 Challenges:
 
-I anticipate working with 120V to be challenging and require special consideration as the failure modes are potentially lethal. I plan to research best practices with working on high-voltage projects and will apply those practices to my work.
-
-Working with wifi may also prove challenging, and is a requirement for this project; making sure I can build this pieces is a top priority.
-
-I also have limited experience working with graphing systems and cloud databases, but my experience suggests that this project is doable, if complicated. In order to reduce the risk, I plan to experiment with these two pieces a little more before committing to this component of the project. (If this doesn't work out, there will not be a "historical data" piece of the project, but everything else should work fine.)
-
-Finally, building a web interface can also be quite complicated, so I expect that will take a lot of time to get right, but a rough version should suffice for the project.
+Working with the sensors that work with heat and temperature could be challenging if I want to simulate the behavior of the sunlight.
+The other challenge could be direction of the Louvers to block the source of light or let it in in an efficient way.
 
 Timeline
 
 What parts of the project do you anticipate you will complete in each of the next 5 weeks?
 
 Week 1: Write proposal.
-Week 2: Acquire hardware components: relay, current sensor, wifi, and build a prototype circuit with those pieces.
-Week 3: Build a first version of the software that displays current power usage and an on/off switch.
+Week 2: Acquire hardware components.
+Week 3: Write the code.
 Week 4: Integrate all the components together and debug.
 Week 5: Present complete project.
